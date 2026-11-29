@@ -11,7 +11,8 @@
     "reset:simulator": "xcrun simctl erase all",
     "android": "npx expo start --android",
     "ios": "npx expo start --ios",
-    "build": "eas build",
+    "build": "EAS_BUILD_NO_EXPO_GO_WARNING=true eas build",
+    "build:prod": "EAS_BUILD_NO_EXPO_GO_WARNING=true eas build --profile production --platform all",
     "publish:prod": "eas update --branch production"
   },
   "dependencies": {
